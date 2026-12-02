@@ -1,4 +1,6 @@
-﻿namespace C_Basics05
+﻿using C_Basics05.Enums;
+
+namespace C_Basics05
 {
     internal class Program
     {
@@ -19,12 +21,17 @@
 
             #endregion
 
-
             #region Question 3
 
             Book book = new Book();
 
-            Console.WriteLine(book.Title); // No compilation error because the field is public and can be accessed from anywhere.
+            //Console.WriteLine(book.Title); // No compilation error because the field is public and can be accessed from anywhere.
+            #endregion
+
+            #region Question 4
+
+            Console.WriteLine(book.Genre);
+
             #endregion
 
         }
