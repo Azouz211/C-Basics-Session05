@@ -36,11 +36,19 @@ namespace C_Basics05
 
             #region Question 5
 
-            Console.WriteLine((int)GenreEnum.Fictin);     
-            Console.WriteLine((int)GenreEnum.NonFiction); 
-            Console.WriteLine((int)GenreEnum.Science);    
+            //Console.WriteLine((int)GenreEnum.Fictin);     
+            //Console.WriteLine((int)GenreEnum.NonFiction); 
+            //Console.WriteLine((int)GenreEnum.Science);
 
 
+
+            #endregion
+
+            #region Question 6
+
+            int genreNumber = 1;
+            GenreEnum genre = (GenreEnum)genreNumber;
+            Console.WriteLine(genre);
 
             #endregion
 
