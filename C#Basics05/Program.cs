@@ -54,9 +54,17 @@ namespace C_Basics05
 
             #region Question 7
 
-            GenreEnum genre = GenreEnum.Fictin;
-            string genreName = genre.ToString();
-            Console.WriteLine(genreName);
+            //GenreEnum genre = GenreEnum.Fictin;
+            //string genreName = genre.ToString();
+            //Console.WriteLine(genreName);
+
+            #endregion
+
+            #region Question 8 
+
+            string genreText = "Science";
+            GenreEnum genre = (GenreEnum)Enum.Parse(typeof(GenreEnum), genreText);
+            Console.WriteLine(genre);
 
             #endregion
 
