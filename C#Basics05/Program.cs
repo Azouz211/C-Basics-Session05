@@ -30,7 +30,17 @@ namespace C_Basics05
 
             #region Question 4
 
-            Console.WriteLine(book.Genre);
+            //Console.WriteLine(book.Genre);
+
+            #endregion
+
+            #region Question 5
+
+            Console.WriteLine((int)GenreEnum.Fictin);     
+            Console.WriteLine((int)GenreEnum.NonFiction); 
+            Console.WriteLine((int)GenreEnum.Science);    
+
+
 
             #endregion
 
