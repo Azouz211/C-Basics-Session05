@@ -46,9 +46,17 @@ namespace C_Basics05
 
             #region Question 6
 
-            int genreNumber = 1;
-            GenreEnum genre = (GenreEnum)genreNumber;
-            Console.WriteLine(genre);
+            //int genreNumber = 1;
+            //GenreEnum genre = (GenreEnum)genreNumber;
+            //Console.WriteLine(genre);
+
+            #endregion
+
+            #region Question 7
+
+            GenreEnum genre = GenreEnum.Fictin;
+            string genreName = genre.ToString();
+            Console.WriteLine(genreName);
 
             #endregion
 
