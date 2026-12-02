@@ -4,7 +4,14 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+
+            #region Question 1
+
+            Book book = new Book();
+            Console.WriteLine(book.Password); // Cant access the field due to its protection level(Private)
+
+            #endregion
+
         }
     }
 }
