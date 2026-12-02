@@ -14,9 +14,17 @@
 
             #region Question 2 
 
-            Book book = new Book();
-            Console.WriteLine(book.copiesInStock); // No compilation error because the field is internal and can be accessed within the same assembly.
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock); // No compilation error because the field is internal and can be accessed within the same assembly.
 
+            #endregion
+
+
+            #region Question 3
+
+            Book book = new Book();
+
+            Console.WriteLine(book.Title); // No compilation error because the field is public and can be accessed from anywhere.
             #endregion
 
         }
