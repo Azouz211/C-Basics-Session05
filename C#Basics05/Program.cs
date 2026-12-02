@@ -7,8 +7,15 @@
 
             #region Question 1
 
+            //Book book = new Book();
+            //Console.WriteLine(book.Password); // Cant access the field due to its protection level(Private)
+
+            #endregion
+
+            #region Question 2 
+
             Book book = new Book();
-            Console.WriteLine(book.Password); // Cant access the field due to its protection level(Private)
+            Console.WriteLine(book.copiesInStock); // No compilation error because the field is internal and can be accessed within the same assembly.
 
             #endregion
 
