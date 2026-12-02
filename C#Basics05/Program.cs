@@ -62,12 +62,27 @@ namespace C_Basics05
 
             #region Question 8 
 
-            string genreText = "Science";
-            GenreEnum genre = (GenreEnum)Enum.Parse(typeof(GenreEnum), genreText);
-            Console.WriteLine(genre);
+            //string genreText = "Science";
+            //GenreEnum genre = (GenreEnum)Enum.Parse(typeof(GenreEnum), genreText);
+            //Console.WriteLine(genre);
 
             #endregion
 
+            #region Question 9 
+
+            string genreText = "Mystery";
+
+            if (Enum.TryParse<GenreEnum>(genreText, out GenreEnum parsedGenre))
+            {
+                Console.WriteLine(parsedGenre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+
+
+            }
+            #endregion
         }
     }
-}
+    }
